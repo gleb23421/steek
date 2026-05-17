@@ -1,0 +1,333 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#2a0a3a"/>
+      <stop offset="60%" stop-color="#150520"/>
+      <stop offset="100%" stop-color="#0a0010"/>
+    </radialGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e0a2e"/>
+      <stop offset="100%" stop-color="#0e0418"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d07a"/>
+      <stop offset="30%" stop-color="#e8a820"/>
+      <stop offset="65%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#c97f10"/>
+    </linearGradient>
+    <linearGradient id="goldGradV" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5d07a"/>
+      <stop offset="50%" stop-color="#e8a820"/>
+      <stop offset="100%" stop-color="#c97f10"/>
+    </linearGradient>
+    <linearGradient id="redStripe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b000000" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#aa1100"/>
+      <stop offset="50%" stop-color="#cc2200"/>
+      <stop offset="80%" stop-color="#aa1100"/>
+      <stop offset="100%" stop-color="#6b000000" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="cardShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="0" stdDeviation="30" flood-color="#000000" flood-opacity="0.8"/>
+    </filter>
+    <filter id="goldGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#e8a820" flood-opacity="0.9"/>
+    </filter>
+    <filter id="devilShadow" x="-20%" y="-10%" width="150%" height="130%">
+      <feDropShadow dx="4" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.7"/>
+    </filter>
+    <filter id="textGlow" x="-10%" y="-30%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="0" stdDeviation="8" flood-color="#e8a820" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+
+  <!-- ===== BACKGROUND ===== -->
+  <rect width="1920" height="1080" fill="url(#bgGrad)"/>
+
+  <!-- Atmosphere blobs -->
+  <ellipse cx="300" cy="540" rx="320" ry="260" fill="#6b0000" opacity="0.07"/>
+  <ellipse cx="1620" cy="540" rx="320" ry="260" fill="#6b0000" opacity="0.07"/>
+  <ellipse cx="960" cy="540" rx="500" ry="300" fill="#3a006a" opacity="0.1"/>
+
+  <!-- Decorative circles background -->
+  <circle cx="180" cy="180" r="320" fill="none" stroke="#4a1060" stroke-width="1.5" opacity="0.25"/>
+  <circle cx="180" cy="180" r="200" fill="none" stroke="#4a1060" stroke-width="1" opacity="0.2"/>
+  <circle cx="1740" cy="900" r="300" fill="none" stroke="#4a1060" stroke-width="1.5" opacity="0.25"/>
+  <circle cx="1740" cy="900" r="180" fill="none" stroke="#4a1060" stroke-width="1" opacity="0.2"/>
+
+  <!-- Stars scattered -->
+  <g fill="#fde68a">
+    <circle cx="120" cy="90" r="2" opacity="0.8"/>
+    <circle cx="320" cy="60" r="1.5" opacity="0.6"/>
+    <circle cx="500" cy="110" r="2" opacity="0.7"/>
+    <circle cx="80" cy="300" r="1.5" opacity="0.5"/>
+    <circle cx="420" cy="250" r="1" opacity="0.6"/>
+    <circle cx="200" cy="450" r="2" opacity="0.7"/>
+    <circle cx="100" cy="600" r="1.5" opacity="0.5"/>
+    <circle cx="280" cy="780" r="2" opacity="0.6"/>
+    <circle cx="150" cy="900" r="1.5" opacity="0.7"/>
+    <circle cx="400" cy="1000" r="1" opacity="0.5"/>
+    <circle cx="1520" cy="80" r="2" opacity="0.8"/>
+    <circle cx="1700" cy="140" r="1.5" opacity="0.6"/>
+    <circle cx="1820" cy="60" r="2" opacity="0.7"/>
+    <circle cx="1650" cy="300" r="1.5" opacity="0.5"/>
+    <circle cx="1800" cy="450" r="2" opacity="0.7"/>
+    <circle cx="1720" cy="600" r="1.5" opacity="0.6"/>
+    <circle cx="1850" cy="750" r="1" opacity="0.5"/>
+    <circle cx="1600" cy="900" r="2" opacity="0.7"/>
+    <circle cx="1750" cy="1000" r="1.5" opacity="0.6"/>
+  </g>
+
+  <!-- 4-point sparkles -->
+  <g fill="#fde68a">
+    <path d="M160,380 L163,390 L173,393 L163,396 L160,406 L157,396 L147,393 L157,390 Z" opacity="0.7"/>
+    <path d="M1760,380 L1763,390 L1773,393 L1763,396 L1760,406 L1757,396 L1747,393 L1757,390 Z" opacity="0.7"/>
+    <path d="M250,700 L252,707 L259,709 L252,711 L250,718 L248,711 L241,709 L248,707 Z" opacity="0.6"/>
+    <path d="M1670,700 L1672,707 L1679,709 L1672,711 L1670,718 L1668,711 L1661,709 L1668,707 Z" opacity="0.6"/>
+    <path d="M450,950 L452,957 L459,959 L452,961 L450,968 L448,961 L441,959 L448,957 Z" opacity="0.5"/>
+    <path d="M1470,950 L1472,957 L1479,959 L1472,961 L1470,968 L1468,961 L1461,959 L1468,957 Z" opacity="0.5"/>
+  </g>
+
+  <!-- ===== CORNER ORNAMENTS ===== -->
+  <!-- Top-left -->
+  <g stroke="url(#goldGrad)" fill="none" opacity="0.65" filter="url(#goldGlow)">
+    <polyline points="40,160 40,40 160,40" stroke-width="2.5"/>
+    <polyline points="55,140 55,55 140,55" stroke-width="1.5"/>
+    <circle cx="55" cy="55" r="5" fill="url(#goldGrad)" stroke="none"/>
+    <circle cx="140" cy="55" r="3" fill="url(#goldGrad)" stroke="none"/>
+    <circle cx="55" cy="140" r="3" fill="url(#goldGrad)" stroke="none"/>
+    <line x1="55" y1="55" x2="140" y2="55" stroke-width="1"/>
+    <line x1="55" y1="55" x2="55" y2="140" stroke-width="1"/>
+  </g>
+  <!-- Top-right -->
+  <g stroke="url(#goldGrad)" fill="none" opacity="0.65" filter="url(#goldGlow)" transform="translate(1920,0) scale(-1,1)">
+    <polyline points="40,160 40,40 160,40" stroke-width="2.5"/>
+    <polyline points="55,140 55,55 140,55" stroke-width="1.5"/>
+    <circle cx="55" cy="55" r="5" fill="url(#goldGrad)" stroke="none"/>
+    <circle cx="140" cy="55" r="3" fill="url(#goldGrad)" stroke="none"/>
+    <circle cx="55" cy="140" r="3" fill="url(#goldGrad)" stroke="none"/>
+  </g>
+  <!-- Bottom-left -->
+  <g stroke="url(#goldGrad)" fill="none" opacity="0.65" filter="url(#goldGlow)" transform="translate(0,1080) scale(1,-1)">
+    <polyline points="40,160 40,40 160,40" stroke-width="2.5"/>
+    <polyline points="55,140 55,55 140,55" stroke-width="1.5"/>
+    <circle cx="55" cy="55" r="5" fill="url(#goldGrad)" stroke="none"/>
+    <circle cx="140" cy="55" r="3" fill="url(#goldGrad)" stroke="none"/>
+    <circle cx="55" cy="140" r="3" fill="url(#goldGrad)" stroke="none"/>
+  </g>
+  <!-- Bottom-right -->
+  <g stroke="url(#goldGrad)" fill="none" opacity="0.65" filter="url(#goldGlow)" transform="translate(1920,1080) scale(-1,-1)">
+    <polyline points="40,160 40,40 160,40" stroke-width="2.5"/>
+    <polyline points="55,140 55,55 140,55" stroke-width="1.5"/>
+    <circle cx="55" cy="55" r="5" fill="url(#goldGrad)" stroke="none"/>
+    <circle cx="140" cy="55" r="3" fill="url(#goldGrad)" stroke="none"/>
+    <circle cx="55" cy="140" r="3" fill="url(#goldGrad)" stroke="none"/>
+  </g>
+
+  <!-- ===== MAIN CARD ===== -->
+  <!-- Card outer gold border glow -->
+  <rect x="554" y="184" width="812" height="532" rx="28" ry="28"
+        fill="none" stroke="#e8a820" stroke-width="1" opacity="0.3" filter="url(#softGlow)"/>
+
+  <!-- Card shadow -->
+  <rect x="560" y="190" width="800" height="520" rx="24" ry="24"
+        fill="#000000" opacity="0.6" filter="url(#cardShadow)"/>
+
+  <!-- Card body -->
+  <rect x="560" y="190" width="800" height="520" rx="24" ry="24"
+        fill="url(#cardGrad)"/>
+
+  <!-- Card inner subtle texture lines -->
+  <rect x="560" y="190" width="800" height="520" rx="24" ry="24"
+        fill="none" stroke="#3a1060" stroke-width="1" opacity="0.5"/>
+
+  <!-- Card gold outer border -->
+  <rect x="558" y="188" width="804" height="524" rx="26" ry="26"
+        fill="none" stroke="url(#goldGrad)" stroke-width="3" filter="url(#goldGlow)" opacity="0.9"/>
+
+  <!-- Card gold inner border (double frame effect) -->
+  <rect x="572" y="202" width="776" height="496" rx="18" ry="18"
+        fill="none" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.5"/>
+
+  <!-- Corner diamond ornaments on card -->
+  <g fill="url(#goldGrad)" filter="url(#goldGlow)" opacity="0.9">
+    <!-- Top-left diamond -->
+    <polygon points="572,202 580,210 572,218 564,210"/>
+    <!-- Top-right diamond -->
+    <polygon points="1348,202 1356,210 1348,218 1340,210"/>
+    <!-- Bottom-left diamond -->
+    <polygon points="572,698 580,706 572,714 564,706"/>
+    <!-- Bottom-right diamond -->
+    <polygon points="1348,698 1356,706 1348,714 1340,706"/>
+  </g>
+
+  <!-- Top decorative line with center ornament -->
+  <line x1="610" y1="252" x2="870" y2="252" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.6"/>
+  <line x1="1050" y1="252" x2="1310" y2="252" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.6"/>
+  <polygon points="960,244 968,252 960,260 952,252" fill="url(#goldGrad)" opacity="0.9"/>
+
+  <!-- Red accent divider stripe -->
+  <rect x="600" y="270" width="720" height="3" rx="1.5" fill="url(#redStripe)" opacity="0.8"/>
+
+  <!-- Bottom decorative line -->
+  <line x1="610" y1="658" x2="870" y2="658" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.6"/>
+  <line x1="1050" y1="658" x2="1310" y2="658" stroke="url(#goldGrad)" stroke-width="1.5" opacity="0.6"/>
+  <polygon points="960,650 968,658 960,666 952,658" fill="url(#goldGrad)" opacity="0.9"/>
+
+  <!-- Red accent divider bottom -->
+  <rect x="600" y="635" width="720" height="3" rx="1.5" fill="url(#redStripe)" opacity="0.8"/>
+
+  <!-- ===== GAME ICON PLACEHOLDER ===== -->
+  <!-- Placeholder box - transparent with dashed gold border -->
+  <rect x="640" y="300" width="160" height="160" rx="16" ry="16"
+        fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-dasharray="8,4" opacity="0.7"/>
+  <rect x="640" y="300" width="160" height="160" rx="16" ry="16"
+        fill="#ffffff" opacity="0.04"/>
+  <!-- Placeholder icon label -->
+  <text x="720" y="373" font-family="Georgia, serif" font-size="11" fill="#e8a820"
+        text-anchor="middle" opacity="0.5" letter-spacing="1">ICON</text>
+  <text x="720" y="390" font-family="Georgia, serif" font-size="11" fill="#e8a820"
+        text-anchor="middle" opacity="0.5" letter-spacing="1">HERE</text>
+
+  <!-- ===== CARD TEXT CONTENT ===== -->
+  <!-- Game/Service title -->
+  <text x="840" y="345" font-family="Georgia, 'Times New Roman', serif" font-size="36"
+        font-weight="bold" fill="url(#goldGrad)" text-anchor="start"
+        filter="url(#textGlow)" letter-spacing="2">Название игры</text>
+
+  <!-- Subtitle / service type -->
+  <text x="840" y="385" font-family="Georgia, 'Times New Roman', serif" font-size="18"
+        fill="#cc9933" text-anchor="start" opacity="0.85" letter-spacing="1">Тип услуги / категория</text>
+
+  <!-- Divider under title -->
+  <line x1="840" y1="400" x2="1290" y2="400" stroke="url(#goldGrad)" stroke-width="1" opacity="0.4"/>
+
+  <!-- Description text placeholder -->
+  <text x="840" y="435" font-family="Georgia, 'Times New Roman', serif" font-size="20"
+        fill="#e8d8f0" text-anchor="start" opacity="0.9">Описание услуги — первая строка</text>
+  <text x="840" y="465" font-family="Georgia, 'Times New Roman', serif" font-size="20"
+        fill="#e8d8f0" text-anchor="start" opacity="0.9">Вторая строка описания товара</text>
+  <text x="840" y="495" font-family="Georgia, 'Times New Roman', serif" font-size="20"
+        fill="#e8d8f0" text-anchor="start" opacity="0.9">Третья строка — дополнительно</text>
+
+  <!-- Bullet points -->
+  <circle cx="852" cy="526" r="4" fill="#cc2200" opacity="0.9"/>
+  <text x="866" y="531" font-family="Georgia, 'Times New Roman', serif" font-size="17"
+        fill="#c8b8e0" text-anchor="start" opacity="0.8">Преимущество или детали 1</text>
+
+  <circle cx="852" cy="554" r="4" fill="#cc2200" opacity="0.9"/>
+  <text x="866" y="559" font-family="Georgia, 'Times New Roman', serif" font-size="17"
+        fill="#c8b8e0" text-anchor="start" opacity="0.8">Преимущество или детали 2</text>
+
+  <circle cx="852" cy="582" r="4" fill="#cc2200" opacity="0.9"/>
+  <text x="866" y="587" font-family="Georgia, 'Times New Roman', serif" font-size="17"
+        fill="#c8b8e0" text-anchor="start" opacity="0.8">Преимущество или детали 3</text>
+
+  <!-- ===== DEVIL MASCOT (Cuphead style - sitting on card bottom edge) ===== -->
+  <!-- Devil body group, seated on bottom-right edge of card -->
+  <g transform="translate(1240, 580)" filter="url(#devilShadow)">
+    <!-- Tail (behind body) -->
+    <path d="M30,90 Q60,130 40,160 Q30,175 50,180 Q65,183 60,170"
+          stroke="#8b1100" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <circle cx="65" cy="168" r="8" fill="#cc2200" stroke="#8b1100" stroke-width="2"/>
+    <!-- Arrow tip on tail -->
+    <polygon points="65,158 71,172 59,172" fill="#8b1100"/>
+
+    <!-- Left leg (dangling off edge) -->
+    <ellipse cx="10" cy="110" rx="16" ry="30" fill="#cc2200" stroke="#8b1100" stroke-width="2" transform="rotate(-10,10,90)"/>
+    <ellipse cx="8" cy="145" rx="13" ry="10" fill="#1a0a2e" stroke="#8b1100" stroke-width="1.5"/>
+
+    <!-- Right leg -->
+    <ellipse cx="50" cy="110" rx="16" ry="30" fill="#cc2200" stroke="#8b1100" stroke-width="2" transform="rotate(10,50,90)"/>
+    <ellipse cx="52" cy="145" rx="13" ry="10" fill="#1a0a2e" stroke="#8b1100" stroke-width="1.5"/>
+
+    <!-- Body -->
+    <ellipse cx="30" cy="75" rx="38" ry="42" fill="#cc2200" stroke="#8b1100" stroke-width="2.5"/>
+
+    <!-- Belly (lighter patch) -->
+    <ellipse cx="30" cy="82" rx="22" ry="26" fill="#e03300" opacity="0.5"/>
+
+    <!-- Vest/jacket detail -->
+    <path d="M12,60 L18,100 L30,95 L42,100 L48,60 Q30,72 12,60 Z"
+          fill="#1a0a2e" stroke="#0a0010" stroke-width="1.5" opacity="0.9"/>
+    <line x1="30" y1="68" x2="30" y2="95" stroke="#e8a820" stroke-width="1.5" opacity="0.7"/>
+
+    <!-- Left arm -->
+    <path d="M-6,65 Q-30,80 -22,105" stroke="#cc2200" stroke-width="14" fill="none"
+          stroke-linecap="round"/>
+    <!-- Left hand (white glove) -->
+    <circle cx="-20" cy="107" r="12" fill="white" stroke="#8b1100" stroke-width="1.5"/>
+    <!-- Fingers on left glove -->
+    <line x1="-26" y1="100" x2="-30" y2="94" stroke="#cccccc" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="-20" y1="97" x2="-21" y2="91" stroke="#cccccc" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="-14" y1="99" x2="-12" y2="93" stroke="#cccccc" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Right arm (resting on card edge / raised slightly) -->
+    <path d="M66,65 Q90,55 88,80" stroke="#cc2200" stroke-width="14" fill="none"
+          stroke-linecap="round"/>
+    <!-- Right hand (white glove) -->
+    <circle cx="90" cy="83" r="12" fill="white" stroke="#8b1100" stroke-width="1.5"/>
+    <line x1="84" y1="76" x2="80" y2="70" stroke="#cccccc" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="90" y1="73" x2="89" y2="67" stroke="#cccccc" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="96" y1="75" x2="98" y2="69" stroke="#cccccc" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Head -->
+    <ellipse cx="30" cy="28" rx="32" ry="30" fill="#cc2200" stroke="#8b1100" stroke-width="2.5"/>
+
+    <!-- Horns -->
+    <path d="M14,4 Q10,-18 18,-22 Q22,-10 20,4" fill="#8b1100" stroke="#6b0000" stroke-width="1.5"/>
+    <path d="M46,4 Q50,-18 42,-22 Q38,-10 40,4" fill="#8b1100" stroke="#6b0000" stroke-width="1.5"/>
+
+    <!-- Ears -->
+    <ellipse cx="-2" cy="28" rx="8" ry="10" fill="#cc2200" stroke="#8b1100" stroke-width="2"/>
+    <ellipse cx="62" cy="28" rx="8" ry="10" fill="#cc2200" stroke="#8b1100" stroke-width="2"/>
+
+    <!-- Eyes - pie cut Cuphead style -->
+    <ellipse cx="18" cy="28" rx="11" ry="11" fill="white" stroke="#1a0a0a" stroke-width="2"/>
+    <ellipse cx="42" cy="28" rx="11" ry="11" fill="white" stroke="#1a0a0a" stroke-width="2"/>
+    <!-- Pupils -->
+    <circle cx="20" cy="30" r="5" fill="#1a0a0a"/>
+    <circle cx="44" cy="30" r="5" fill="#1a0a0a"/>
+    <!-- Eye shine -->
+    <circle cx="22" cy="27" r="2" fill="white"/>
+    <circle cx="46" cy="27" r="2" fill="white"/>
+    <!-- Angry brow lines -->
+    <line x1="10" y1="18" x2="26" y2="22" stroke="#6b0000" stroke-width="3" stroke-linecap="round"/>
+    <line x1="50" y1="18" x2="34" y2="22" stroke="#6b0000" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Wide toothy grin -->
+    <path d="M14,40 Q30,56 46,40" fill="white" stroke="#1a0a0a" stroke-width="2"/>
+    <path d="M14,40 Q30,42 46,40" fill="#8b0000"/>
+    <!-- Teeth -->
+    <rect x="18" y="40" width="6" height="7" fill="white" stroke="#1a0a0a" stroke-width="0.5"/>
+    <rect x="26" y="40" width="6" height="8" fill="white" stroke="#1a0a0a" stroke-width="0.5"/>
+    <rect x="34" y="40" width="6" height="8" fill="white" stroke="#1a0a0a" stroke-width="0.5"/>
+    <rect x="42" y="40" width="6" height="7" fill="white" stroke="#1a0a0a" stroke-width="0.5"/>
+
+    <!-- Small bat wings -->
+    <path d="M-4,55 Q-40,30 -35,10 Q-20,35 -6,50 Z"
+          fill="#6b0030" stroke="#4a0020" stroke-width="1.5" opacity="0.85"/>
+    <path d="M64,55 Q100,30 95,10 Q80,35 66,50 Z"
+          fill="#6b0030" stroke="#4a0020" stroke-width="1.5" opacity="0.85"/>
+    <!-- Wing membrane lines -->
+    <path d="M-4,55 Q-30,25 -35,10" stroke="#4a0020" stroke-width="1" fill="none" opacity="0.5"/>
+    <path d="M64,55 Q90,25 95,10" stroke="#4a0020" stroke-width="1" fill="none" opacity="0.5"/>
+  </g>
+
+  <!-- ===== FILM GRAIN OVERLAY ===== -->
+  <!-- Subtle noise texture using SVG pattern -->
+  <rect width="1920" height="1080" fill="none" opacity="0.03"
+        style="mix-blend-mode:overlay"/>
+
+  <!-- Vignette effect -->
+  <radialGradient id="vignette" cx="50%" cy="50%" r="70%">
+    <stop offset="50%" stop-color="#000000" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity="0.55"/>
+  </radialGradient>
+  <rect width="1920" height="1080" fill="url(#vignette)"/>
+
+</svg>
